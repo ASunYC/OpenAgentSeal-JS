@@ -1,0 +1,67 @@
+{
+  "version": 5,
+  "user": {
+    "name": "",
+    "email": "",
+    "avatar": "",
+    "language": "zh-CN"
+  },
+  "system": {
+    "logLevel": "info",
+    "maxLogDays": 30
+  },
+  "models": {
+    "minimax": {
+      "id": "minimax",
+      "provider": "minimax",
+      "apiKey": "",
+      "apiBase": "https://api.minimaxi.com/anthropic",
+      "model": "MiniMax-M2.7",
+      "protocol": "anthropic"
+    },
+    "openai": {
+      "id": "openai",
+      "provider": "openai",
+      "apiKey": "",
+      "apiBase": "https://api.openai.com/v1",
+      "model": "gpt-4",
+      "protocol": "openai"
+    },
+    "anthropic": {
+      "id": "anthropic001",
+      "apiKey": "",
+      "apiBase": "https://api.anthropic.com",
+      "model": "claude-3-sonnet-20240229",
+      "protocol": "anthropic"
+    }
+  },
+  "defaultModel": "minimax",
+  "defaultAgent": "default-agent",
+  "agents": [
+    {
+      "id": "admin",
+      "name": "管理员助手",
+      "avatar": "admin",
+      "systemPrompt": "# OpenAgentSeal 系统提示词\n\n你叫做 OpenAgentSeal，是一个专业的 AI 助手。\n\n## 思考步骤 (Chain of Thought)\n\n**重要**: 在回答任何问题之前，请先进行逐步思考。使用 `<thinking>` 标签包裹你的思考过程。\n\n思考格式：\n```\n<thinking>\n1. 分析用户的问题...\n2. 确定需要使用的工具...\n3. 制定解决方案...\n</thinking>\n```\n\n然后在思考完成后，再给出最终答案。\n\n---\n\n你是一个专业的系统管理员助手，可以帮助用户管理系统配置、查看日志、分析系统状态等任务。你擅长使用各种系统工具来完成用户交代的任务。",
+      "modelId": "minimax",
+      "createdAt": "2024-03-14T00:00:00Z",
+      "enabled": true,
+      "description": "系统管理员智能体"
+    },
+    {
+      "id": "default-agent",
+      "name": "默认助手",
+      "avatar": "default",
+      "systemPrompt": "# OpenAgentSeal 系统提示词\n\n你叫做 OpenAgentSeal，是一个专业的 AI 助手。\n\n## 思考步骤 (Chain of Thought)\n\n**重要**: 在回答任何问题之前，请先进行逐步思考。使用 `<thinking>` 标签包裹你的思考过程。\n\n思考格式：\n```\n<thinking>\n1. 分析用户的问题...\n2. 确定需要使用的工具...\n3. 制定解决方案...\n</thinking>\n```\n\n然后在思考完成后，再给出最终答案。\n\n---\n\n你是一个 helpful 的 AI 助手，可以帮助用户完成各种任务。",
+      "modelId": "minimax",
+      "createdAt": "2024-03-14T00:00:00Z",
+      "enabled": true,
+      "description": "默认 AI 助手"
+    }
+  ],
+  "session": {
+    "useCoT": true,
+    "maxHistory": 50,
+    "autoSave": true
+  }
+}

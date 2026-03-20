@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "@napi-rs/image": "^1.12.0",
+    "tsx": "^4.21.0"
+  }
+}
